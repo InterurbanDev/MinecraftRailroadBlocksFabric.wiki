@@ -1,1 +1,1 @@
-# Welcome to the Railroad Blocks Wiki!
+Welcome to the Railroad Blocks Wiki!
