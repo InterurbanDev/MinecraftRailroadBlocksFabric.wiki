@@ -1,11 +1,23 @@
 # Wooden Crossbuck
 
-The wooden crossbuck is an slightly cheaper to produce version of the crossbuck. It can be built by using five iron ingots in an X shape and one wooden stick in the bottom middle slot.
+The wooden crossbuck is a slightly cheaper to produce version of the crossbuck, but it is weaker. It can be built by using five iron ingots in an X shape and one wooden stick in the bottom middle slot.
 
 ![2022-04-06_21 47 05-1](https://user-images.githubusercontent.com/72585301/162104199-e94b29be-a7dc-43a9-b060-fa6c44fa2463.png)
 
+| Wooden Crossbuck |  |
+| --- | --- |
+| Stackable | Yes (64) |
+| Tools | Hand |
+| Transparent | Yes |
+| Waterloggable | Yes |
 
-| Fence |  |
+# Iron Crossbuck
+
+The iron crossbuck is a slightly more expensive version of the crossbuck, but it is stronger. It can be built by using six iron ingots.
+
+
+
+| Iron Crossbuck |  |
 | --- | --- |
 | Stackable | Yes (64) |
 | Tools | Hand |
