@@ -23,3 +23,25 @@ The iron crossbuck is a slightly more expensive version of the crossbuck, but it
 | Tools | Hand |
 | Transparent | Yes |
 | Waterloggable | Yes |
+
+# Wooden Pole
+
+The wooden pole is a block which can be used to elevate other sign blocks. It can be built by using three sticks in a straight line.
+
+| Wooden Pole |  |
+| --- | --- |
+| Stackable | Yes (64) |
+| Tools | Hand |
+| Transparent | Yes |
+| Waterloggable | Yes |
+
+# Iron Pole
+
+The iron pole is a block which can be used to elevate other sign blocks. The iron version is slightly stronger than the wooden variant. It can be built by using three iron ingots in a straight line.
+
+| Iron Pole |  |
+| --- | --- |
+| Stackable | Yes (64) |
+| Tools | Hand |
+| Transparent | Yes |
+| Waterloggable | Yes |
