@@ -8,10 +8,10 @@ This mod adds several railroad-themed blocks to Minecraft.
 
 ## Mod Versions
 
-| Mod Version | Supported |
-| --- | --- |
-| 0.1.1 | :white_check_mark: |
-| 0.1.0 | :x: |
+| Mod Version | Supported | Description |
+| --- | --- | --- |
+| 0.1.1 | :white_check_mark: | Updated mod to 1.18.2 |
+| 0.1.0 | :x: | Initial Mod |
 
 ## Supported Minecraft Versions
 
