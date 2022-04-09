@@ -8,7 +8,7 @@ The wooden pole is a block which can be used to elevate other sign blocks. It ca
 | --- | --- |
 | Stackable | Yes (64) |
 | Strength | 1 |
-| Tools | Hand |
+| Tools | Hand, Axe |
 | Transparent | Yes |
 | Waterloggable | Yes |
 
@@ -22,7 +22,7 @@ The wooden crossbuck warns that you are near a railroad crossing. The wooden cro
 | --- | --- |
 | Stackable | Yes (64) |
 | Strength | 1 |
-| Tools | Hand |
+| Tools | Hand, Axe |
 | Transparent | Yes |
 | Waterloggable | Yes |
 
@@ -35,8 +35,8 @@ The iron pole is a block which can be used to elevate other sign blocks. The iro
 | Iron Pole |  |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 5 |
-| Tools | Hand |
+| Strength | 2 |
+| Tools | Hand, Axe |
 | Transparent | Yes |
 | Waterloggable | Yes |
 
@@ -49,8 +49,8 @@ The iron crossbuck warns that you are near a railroad crossing. The iron crossbu
 | Iron Crossbuck |  |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 5 |
-| Tools | Hand |
+| Strength | 2 |
+| Tools | Hand, Axe |
 | Transparent | Yes |
 | Waterloggable | Yes |
 
@@ -63,7 +63,7 @@ The Railroad Crossing Advance Warning Sign (RXR Advance Sign) warns that you are
 | RXR Advance Sign |  |
 | --- | --- |
 | Stackable | Yes (64) |
-| Strength | 5 |
-| Tools | Hand |
+| Strength | 2 |
+| Tools | Hand, Axe |
 | Transparent | Yes |
 | Waterloggable | Yes |
