@@ -1,6 +1,6 @@
 # Welcome to the Railroad Blocks Wiki!
 
-![image](https://user-images.githubusercontent.com/72585301/162347961-c5bc2b94-13d3-4e54-96f8-dd62934ae2c3.png)
+![Railroad Blocks](https://user-images.githubusercontent.com/72585301/162553408-f6b9f69a-90e4-493c-a72f-1f7e793d3c7b.png)
 
 This mod adds several railroad-themed blocks to Minecraft.
 
