@@ -23,4 +23,4 @@ This mod adds several railroad-themed blocks to Minecraft.
 
 ## Forge
 
-The forge version of this mod is still under development.
+[Click here](https://github.com/SamTheGamer39/MinecraftRailroadBlocks) to go to the Forge version of this mod.
