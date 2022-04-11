@@ -19,7 +19,7 @@ This mod adds several railroad-themed blocks to Minecraft.
 
 | Minecraft Version | Supported |
 | --- | --- |
-| >= 1.19 | :x: |
+| >= 1.19 | :question: |
 | 1.18.x | :white_check_mark: |
 | < 1.18 | :x: |
 
