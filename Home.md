@@ -11,7 +11,7 @@ This wiki is for the Fabric version of this mod.
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
-| 0.3.0-beta | :white_check_mark: | Added signaling flags |
+| 0.3.0 | :white_check_mark: | Added signaling flags |
 | 0.2.0 | :white_check_mark: | Added whistle sign |
 | 0.1.2 | :x: | Added a custom mod tab |
 | 0.1.1 | :x: | Updated mod to 1.18.2 |
@@ -21,7 +21,7 @@ This wiki is for the Fabric version of this mod.
 
 | Minecraft Version | Supported |
 | --- | --- |
-| >= 1.19 | :x: |
+| 1.19 | :white_check_mark: |
 | 1.18.x | :white_check_mark: |
 | < 1.18 | :x: |
 
