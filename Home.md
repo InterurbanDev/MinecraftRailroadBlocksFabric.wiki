@@ -17,6 +17,8 @@ This wiki is for the Fabric version of this mod.
 | 0.1.1 | :x: | Updated mod to 1.18.2 |
 | 0.1.0 | :x: | Initial Mod |
 
+Mod versions listed as unsupported (with a :x: next to them) may have issues, and you should update as soon as possible.
+
 ## Supported Minecraft Versions
 
 | Minecraft Version | Supported |
@@ -24,6 +26,8 @@ This wiki is for the Fabric version of this mod.
 | 1.19 | :white_check_mark: |
 | 1.18.x | :white_check_mark: |
 | < 1.18 | :x: |
+
+This shows all Minecraft versions for which a current version of the mod is available.
 
 ## Forge
 
