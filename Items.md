@@ -1,3 +1,7 @@
+# Blue Flag
+
+The green flag is an item which can be used to signal trains. It is typically used to indicate an unusual condition in which equipment or trains should not operate. For example, it could be used to indicate that a train should not be moved for safety. The item can be held in your hand like any tool.
+
 # Green Flag
 
 The green flag is an item which can be used to signal trains. It is typically used to indicate it is safe to proceed. The item can be held in your hand like any tool.
