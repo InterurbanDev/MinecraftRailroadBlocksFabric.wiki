@@ -11,6 +11,7 @@ This wiki is for the Fabric version of this mod.
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
+| 0.3.1 | :white_check_mark: | Added blue safety flag |
 | 0.3.0 | :white_check_mark: | Added signaling flags |
 | 0.2.0 | :white_check_mark: | Added whistle sign |
 | 0.1.2 | :white_check_mark: | Added a custom mod tab |
