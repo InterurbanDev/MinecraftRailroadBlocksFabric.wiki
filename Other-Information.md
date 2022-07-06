@@ -9,7 +9,7 @@ If you have any suggestions you can submit them in the [ideas section](https://g
 # Frequently Asked Questions (FAQ)
 **Are any additional mods required?**
 
-Yes, the Fabric version of this mod currently requires downloading the Fabric API, which can be downloaded at their [Github Page](https://github.com/FabricMC/fabric) or their [Curseforge page](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
+Yes, the Fabric version of this mod requires downloading the Fabric API, which can be downloaded at their [Github Page](https://github.com/FabricMC/fabric) or their [Curseforge page](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
 
 **Will you add version support for Minecraft 1.X.X?**
 
