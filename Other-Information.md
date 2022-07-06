@@ -7,6 +7,10 @@ You can report issues with this mod in the following locations:
 If you have any suggestions you can submit them in the [ideas section](https://github.com/SamTheGamer39/MinecraftRailroadBlocksFabric/discussions/categories/ideas) of the discussions page.
 
 # Frequently Asked Questions (FAQ)
+**Are any additional mods required?**
+
+Yes, the Fabric version of this mod currently requires downloading the Fabric API, which can be downloaded at their [Github Page](https://github.com/FabricMC/fabric) or their [Curseforge page](https://www.curseforge.com/minecraft/mc-mods/fabric-api).
+
 **Will you add version support for Minecraft 1.X.X?**
 
 We have not decided which versions will be supported and which will not. If you want us to consider a specific version, please consider creating an issue/discussion for it on the Github page.
