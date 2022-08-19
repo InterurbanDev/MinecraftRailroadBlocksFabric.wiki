@@ -29,5 +29,5 @@ Please note that the Forge version of this mod only supports the following versi
 | >= 1.19 | :x: |
 | 1.18.x | :white_check_mark: |
 | 1.17.x | :x: |
-| 1.16.x | white_check_mark: |
+| 1.16.x | :white_check_mark: |
 | < 1.16 | :x: |
