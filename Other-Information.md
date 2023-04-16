@@ -26,7 +26,7 @@ This mod also has a Forge version. You can view its source [here](https://github
 Please note that the Forge version of this mod only supports the following versions.
 | Minecraft Version | Supported |
 | --- | --- |
-| > 1.19.3 | :x: |
+| 1.19.3+ | :x: |
 | 1.19 - 1.19.2 | :white_check_mark: |
 | 1.18.x | :white_check_mark: |
 | 1.17.x | :x: |
