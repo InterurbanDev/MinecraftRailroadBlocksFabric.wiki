@@ -34,6 +34,7 @@ Mod versions listed as unsupported (with a :x: next to them) may have issues, an
 
 This shows all Minecraft versions for which a current version of the mod is available.
 
-## Forge/NeoForged
+## Other Mod Loaders
+### Forge/NeoForged
 
 [Click here](https://github.com/SamTheGamer39/MinecraftRailroadBlocks) to go to the Forge/NeoForged version of this mod.
