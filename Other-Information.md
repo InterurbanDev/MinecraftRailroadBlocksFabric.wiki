@@ -1,7 +1,7 @@
 # Issues
 You can report issues with this mod in the following locations:
 * [Issues for the Fabric version.](https://github.com/SamTheGamer39/MinecraftRailroadBlocksFabric/issues)
-* [Issues for the Forge/NeoForged version.](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/issues)
+* [Issues for the Forge/NeoForge version.](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/issues)
 
 # Suggestions
 If you have any suggestions you can submit them in the [ideas section](https://github.com/SamTheGamer39/MinecraftRailroadBlocksFabric/discussions/categories/ideas) of the discussions page.
@@ -22,8 +22,8 @@ That being said here's some things to consider:
 * Older versions of Minecraft may not support features this mod implements.
 
 # Other Mod Loaders
-This mod also has a Forge/NeoForged version. You can follow these links to its [source](https://github.com/SamTheGamer39/MinecraftRailroadBlocks) or its [wiki](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/wiki).
-Please note that the Forge/NeoForged versions of this mod only support the following versions.
+This mod also has a Forge/NeoForge version. You can follow these links to its [source](https://github.com/SamTheGamer39/MinecraftRailroadBlocks) or its [wiki](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/wiki).
+Please note that the Forge/NeoForge versions of this mod only support the following versions.
 
 ## Forge
 | Minecraft Version | Supported |
@@ -36,7 +36,7 @@ Please note that the Forge/NeoForged versions of this mod only support the follo
 | 1.16.x | :white_check_mark: |
 | < 1.16 | :x: |
 
-## NeoForged
+## NeoForge
 | Minecraft Version | Supported |
 | --- | --- |
 | 1.20.x | :white_check_mark: |
