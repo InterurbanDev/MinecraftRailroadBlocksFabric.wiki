@@ -21,9 +21,11 @@ That being said here's some things to consider:
 * The main reason to support older versions is compatibility with other mods. Versions with more mods available are more likely to be considered.
 * Older versions of Minecraft may not support features this mod implements.
 
-# Forge
+# Other Mod Loaders
 This mod also has a Forge/NeoForged version. You can follow these links to its [source](https://github.com/SamTheGamer39/MinecraftRailroadBlocks) or its [wiki](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/wiki).
-Please note that the Forge/NeoForged version of this mod only supports the following versions.
+Please note that the Forge/NeoForged versions of this mod only support the following versions.
+
+## Forge
 | Minecraft Version | Supported |
 | --- | --- |
 | 1.20.x | :white_check_mark: |
@@ -31,6 +33,11 @@ Please note that the Forge/NeoForged version of this mod only supports the follo
 | 1.19 - 1.19.2 | :white_check_mark: |
 | 1.18.x | :white_check_mark: |
 | 1.17.x | :x: |
-
 | 1.16.x | :white_check_mark: |
 | < 1.16 | :x: |
+
+## NeoForged
+| Minecraft Version | Supported |
+| --- | --- |
+| 1.20.x | :white_check_mark: |
+| < 1.20 | :x: |
