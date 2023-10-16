@@ -31,5 +31,6 @@ Please note that the Forge/NeoForged version of this mod only supports the follo
 | 1.19 - 1.19.2 | :white_check_mark: |
 | 1.18.x | :white_check_mark: |
 | 1.17.x | :x: |
+
 | 1.16.x | :white_check_mark: |
 | < 1.16 | :x: |
