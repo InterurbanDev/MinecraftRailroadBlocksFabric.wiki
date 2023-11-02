@@ -21,6 +21,13 @@ That being said here's some things to consider:
 * The main reason to support older versions is compatibility with other mods. Versions with more mods available are more likely to be considered.
 * Older versions of Minecraft may not support features this mod implements.
 
+# Languages
+
+Minecraft Railroad Blocks supports the following languages:
+- American English
+- British English
+- Simplified Chinese 
+
 # Other Mod Loaders
 This mod also has a Forge/NeoForge version. You can follow these links to its [source](https://github.com/SamTheGamer39/MinecraftRailroadBlocks) or its [wiki](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/wiki).
 Please note that the Forge/NeoForge versions of this mod only support the following versions.
