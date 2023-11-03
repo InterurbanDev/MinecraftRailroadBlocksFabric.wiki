@@ -24,9 +24,16 @@ That being said here's some things to consider:
 # Languages
 
 Minecraft Railroad Blocks supports the following languages:
-- American English
-- British English
-- Simplified Chinese (Coming soon)
+| Language | Support Type | Version |
+| --- | --- | --- |
+| American English | :white_check_mark: | :white_check_mark: |
+| British English | :white_check_mark: | :white_check_mark: |
+| Simplified Chinese | Community | (Will be in next update) |
+
+What are the different support types?
+* A :white_check_mark: means that this language is officially supported, and will be included in every update.
+* "Community" means that someone has contributed this translation for us. However, there is no guarantee it will be updated to newer versions.
+* :x: means that a language is not supported.
 
 # Other Mod Loaders
 This mod also has a Forge/NeoForge version. You can follow these links to its [source](https://github.com/SamTheGamer39/MinecraftRailroadBlocks) or its [wiki](https://github.com/SamTheGamer39/MinecraftRailroadBlocks/wiki).
