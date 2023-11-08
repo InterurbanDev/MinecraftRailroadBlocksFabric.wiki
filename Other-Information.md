@@ -28,7 +28,7 @@ Minecraft Railroad Blocks supports the following languages:
 | --- | --- | --- |
 | American English | :white_check_mark: | :white_check_mark: |
 | British English | :white_check_mark: | :white_check_mark: |
-| Simplified Chinese | Community | Next Version |
+| Simplified Chinese | Community | v0.3.2+ |
 
 What are the different support types?
 * A :white_check_mark: means that this language is officially supported, and will be included in every update.
