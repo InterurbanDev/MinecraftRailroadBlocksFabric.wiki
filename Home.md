@@ -13,6 +13,7 @@ You can download Railroad Blocks from [CurseForge](https://www.curseforge.com/mi
 
 | Mod Version | Supported | Description |
 | --- | --- | --- |
+| 0.3.2 | :white_check_mark: | Added support for Simplified Chinese |
 | 0.3.1 | :white_check_mark: | Added blue safety flag |
 | 0.3.0 | :white_check_mark: | Added signaling flags |
 | 0.2.0 | :white_check_mark: | Added whistle sign |
