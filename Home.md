@@ -1,5 +1,5 @@
 # Welcome to the Railroad Blocks Wiki!
-**This repository and its corresponding wiki have been retired. Future versions of the mod will be hosted at https://github.com/SamTheGamer39/MinecraftRailroadBlocks. Fabric support will be continued at that repository. The [new wiki](https://github.com/InterurbanDev/MinecraftRailroadBlocks/wiki) can also be found at the new repository.**
+**This repository and its corresponding wiki have been retired. Future versions of the mod will be hosted at https://github.com/InterurbanDev/MinecraftRailroadBlocks. Fabric support will be continued at that repository. The [new wiki](https://github.com/InterurbanDev/MinecraftRailroadBlocks/wiki) can also be found at the new repository.**
 
 # Versions
 
